@@ -1,0 +1,126 @@
+/* OmniWave refined UI styles (scoped) */
+
+.ui-refined {
+  font-family: 'Inter', 'Noto Sans KR', ui-sans-serif, system-ui, -apple-system,
+    Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Apple SD Gothic Neo', 'Noto Sans',
+    'Segoe UI Emoji', 'Apple Color Emoji', 'Segoe UI Symbol';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  color-scheme: dark;
+}
+
+/* Panels / Cards */
+.ui-refined .bg-slate-900\/50,
+.ui-refined .bg-slate-900\/80,
+.ui-refined .bg-slate-800\/50,
+.ui-refined .bg-slate-800,
+.ui-refined .bg-slate-800\/60 {
+  backdrop-filter: blur(10px);
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.00));
+  border-color: rgba(148, 163, 184, 0.25) !important; /* slate-400/25 */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.04);
+}
+
+.ui-refined .rounded-xl { border-radius: 14px; }
+.ui-refined .rounded-2xl { border-radius: 16px; }
+
+/* Headings */
+.ui-refined h1, .ui-refined h2, .ui-refined h3 {
+  letter-spacing: -0.02em;
+}
+
+/* Primary / Secondary / Danger buttons */
+.ui-refined .bg-cyan-500 {
+  background: linear-gradient(180deg, #22d3ee, #06b6d4) !important;
+  color: #051f25 !important;
+  box-shadow: 0 6px 18px rgba(34, 211, 238, 0.25), inset 0 1px 0 rgba(255,255,255,0.2);
+  transition: transform 200ms ease, box-shadow 200ms ease, filter 200ms ease;
+}
+.ui-refined .bg-cyan-500:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+}
+.ui-refined .bg-cyan-500:active {
+  transform: translateY(0);
+}
+
+.ui-refined .bg-amber-500 {
+  background: linear-gradient(180deg, #fbbf24, #f59e0b) !important;
+  color: #221708 !important;
+  box-shadow: 0 6px 18px rgba(245, 158, 11, 0.25), inset 0 1px 0 rgba(255,255,255,0.2);
+  transition: transform 200ms ease, box-shadow 200ms ease, filter 200ms ease;
+}
+.ui-refined .bg-amber-500:hover { transform: translateY(-1px); filter: brightness(1.02); }
+.ui-refined .bg-amber-500:active { transform: translateY(0); }
+
+.ui-refined .bg-slate-700 {
+  background: linear-gradient(180deg, #334155, #1f2937) !important; /* slate-700 -> slate-800 */
+  color: #e5e7eb !important; /* slate-200 */
+  border: 1px solid rgba(148,163,184,0.25);
+  transition: transform 200ms ease, filter 200ms ease;
+}
+.ui-refined .bg-slate-700:hover { filter: brightness(1.05); }
+
+.ui-refined .bg-rose-600 {
+  background: linear-gradient(180deg, #fb7185, #e11d48) !important;
+  color: #fff !important;
+  box-shadow: 0 6px 18px rgba(225, 29, 72, 0.25), inset 0 1px 0 rgba(255,255,255,0.12);
+}
+
+/* Ghost danger chips used in lists */
+.ui-refined .text-rose-300.bg-rose-600\/20,
+.ui-refined .bg-rose-600\/20 {
+  background-color: rgba(225, 29, 72, 0.18) !important;
+  border: 1px solid rgba(225,29,72,0.28);
+}
+.ui-refined .bg-rose-600\/40 {
+  background-color: rgba(225, 29, 72, 0.32) !important;
+}
+
+/* Focus states */
+.ui-refined button:focus-visible,
+.ui-refined [role="button"]:focus-visible,
+.ui-refined .bg-cyan-500:focus-visible,
+.ui-refined .bg-amber-500:focus-visible,
+.ui-refined .bg-slate-700:focus-visible,
+.ui-refined .bg-rose-600:focus-visible,
+.ui-refined input:focus-visible,
+.ui-refined textarea:focus-visible,
+.ui-refined select:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.35), 0 1px 1px rgba(0,0,0,0.1) !important;
+}
+
+/* Inputs */
+.ui-refined input,
+.ui-refined textarea,
+.ui-refined select {
+  background-color: rgba(2,6,23,0.6); /* slate-950/60 */
+  border: 1px solid rgba(148,163,184,0.25);
+  color: #e5e7eb;
+}
+.ui-refined input::placeholder,
+.ui-refined textarea::placeholder { color: #94a3b8; }
+
+/* Subtle animated hover for cards */
+.ui-refined .hover\:-translate-y-2:hover { transform: translateY(-6px); }
+
+/* Scrollbar */
+.ui-refined *::-webkit-scrollbar { width: 10px; height: 10px; }
+.ui-refined *::-webkit-scrollbar-track { background: rgba(15,23,42,0.6); }
+.ui-refined *::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #64748b, #475569);
+  border-radius: 8px;
+  border: 2px solid rgba(15,23,42,0.6);
+}
+
+/* Link accents */
+.ui-refined a { color: #67e8f9; }
+.ui-refined a:hover { color: #a5f3fc; }
+
+/* Tag / chip neutralizer */
+.ui-refined .bg-cyan-900\/50 { background-color: rgba(8, 51, 68, 0.4) !important; }
+
+/* Failsafe: ensure document background never shows white under long scrolls */
+html, body { background-color: #0A1024; }
